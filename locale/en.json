@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Qwen4 Toolcall Fix",
+    "description": "Detects tool calls that models write as text inside assistant replies and rewrites them into real tool-call stream chunks before the session log commits, so the agent keeps working instead of stalling on leaked call markup."
+  }
+}

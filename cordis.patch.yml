@@ -1,0 +1,7 @@
+- insert:
+    - id: qwen4-toolcall-fix
+      name: '@local/qwen4-toolcall-fix'
+      config:
+        enabled: true
+        requireKnownTool: true
+        maxCallsPerStep: 16
